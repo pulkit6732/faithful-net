@@ -1,0 +1,11 @@
+{
+  "rfn_params": 43,
+  "mlp_params": 75,
+  "rfn_acc": 0.9244444444444444,
+  "mlp_acc": 0.92,
+  "exact_gap": 1.7763568394002505e-15,
+  "recon_err": 1.3322676295501878e-15,
+  "lie_signal": 1.5438406749762952,
+  "opaque_gap": 6.720569638578899,
+  "demonstrated": true
+}
