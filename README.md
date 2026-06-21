@@ -1,5 +1,5 @@
 # Reversible Faithful Networks (RFN)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20782418.svg)](https://doi.org/10.5281/zenodo.20782418)
 ### Invertibility as a Tamper-Detection Certificate for Additive Attribution
 *with a Two-Axis Completeness Theorem for Regression Hallucination Detection*
 
